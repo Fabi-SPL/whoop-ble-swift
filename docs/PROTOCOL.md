@@ -2,7 +2,7 @@
 
 Everything below is observed behaviour on firmware v1.1.41. It is not official documentation and WHOOP has never published a spec. Where a field is inferred rather than confirmed, it says so.
 
-Base protocol credit: [jogolden/whoomp](https://github.com/jogolden/whoomp) for the frame layout, CRC-8 polynomial, core command set and IMU packet shape. [bWanShiTong/reverse-engineering-whoop](https://github.com/bWanShiTong/reverse-engineering-whoop) for command 107 and the realtime temperature encoding. The remainder is documented here for the first time.
+Base protocol credit: jogolden/whoomp (no longer public; [archived copy](https://web.archive.org/web/20250522035624/https://github.com/jogolden/whoomp)) for the frame layout, CRC-8 polynomial, core command set and IMU packet shape. bWanShiTong/reverse-engineering-whoop (no longer public; [archived copy](https://web.archive.org/web/20260408131331/https://github.com/bWanShiTong/reverse-engineering-whoop)) for command 107 and the realtime temperature encoding. The remainder is documented here for the first time.
 
 ## GATT
 

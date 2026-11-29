@@ -58,7 +58,7 @@ The package is transport agnostic. It builds and parses bytes. You bring your ow
 
 ## Provenance
 
-The base protocol, meaning the frame layout, the CRC-8 polynomial, the core command identifiers and the IMU packet shape, comes from [jogolden/whoomp](https://github.com/jogolden/whoomp), which reverse engineered the decompiled WHOOP app. This package is an independent Swift implementation of that protocol description rather than a port of its code, and the CRC-8 table is generated from the polynomial rather than copied. The command 107 hypothesis and the realtime temperature encoding come from [bWanShiTong/reverse-engineering-whoop](https://github.com/bWanShiTong/reverse-engineering-whoop).
+The base protocol, meaning the frame layout, the CRC-8 polynomial, the core command identifiers and the IMU packet shape, comes from jogolden/whoomp (no longer public; [archived copy](https://web.archive.org/web/20250522035624/https://github.com/jogolden/whoomp)), which reverse engineered the decompiled WHOOP app. This package is an independent Swift implementation of that protocol description rather than a port of its code, and the CRC-8 table is generated from the polynomial rather than copied. The command 107 hypothesis and the realtime temperature encoding come from bWanShiTong/reverse-engineering-whoop (no longer public; [archived copy](https://web.archive.org/web/20260408131331/https://github.com/bWanShiTong/reverse-engineering-whoop)).
 
 The following decoders are original work in this repository, derived from byte-offset analysis over captured packets rather than from prior art:
 
